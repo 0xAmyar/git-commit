@@ -15,7 +15,7 @@ jobs:
 
     - name: Set up Git
       run: |
-        git config --global user.email "ozerusoz@gmail.com"
+        git config --global user.email "navidozer@gmail.com"
         git config --global user.name "0xAmyar"
 
     - name: Select Random Sticker
